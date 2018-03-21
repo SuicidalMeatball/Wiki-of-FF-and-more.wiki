@@ -1,1 +1,1 @@
-idk what I'm doing
+Beginners guide to creatures in the FF multiverse; A daily updated guide to beasts, bloods, and viruses. 

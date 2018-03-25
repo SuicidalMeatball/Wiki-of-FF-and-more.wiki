@@ -8,4 +8,3 @@ Beginners guide to creatures in the FF multiverse; A daily updated guide to beas
 * BB- Beast Blood
 * 'A'- 'Alien'
 * AN- Angel
-

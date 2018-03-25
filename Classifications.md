@@ -3,5 +3,5 @@ Beast Bloods: The word 'Beast blood' is an umbrella term used to classify certai
 *     Example characters who are Beast Bloods: The 19th generation of the Winchester family (Vladimir Winchester, Cynthia Winchester,Natasha Winchester, and Nick Winchester), Zelda Wylder.
 
 * Sin Bloods: The word 'Sin Blood' is an umbrella term used to classify certain species, usually these 'Sin Bloods' are considered 'evil' or 'bad', but most Sin Bloods lead normal lives, 'normal' as in the average human life. 
-*     Examples of Sin Bloods: Demons, Reapers, Leviathans, Fallen Angels, and other specie mixes. 
+*     Examples of Sin Bloods: Demons, Reapers, Leviathans, Fallen Angels, Cross Road Demons, Grim Reapers,  
 *     Examples of characters who are Sin Bloods: Scott Parkinson(Fallen Angel), Paul Skitter(Vampire)

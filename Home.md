@@ -1,4 +1,4 @@
-Beginners guide to creatures in the FF multiverse; A daily updated guide to beasts, bloods, and viruses. Written by Zach Tomlin-Smith (@Zodiac_DRAWS)
+Beginners guide to creatures in the FF multiverse; A daily updated guide to beasts, breeds, and viruses. Written by Zach Tomlin-Smith (@Zodiac_DRAWS)
 1. Terms:
 * D- Demon
 * Vamp or V- Vampire
